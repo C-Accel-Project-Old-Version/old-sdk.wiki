@@ -18,6 +18,11 @@
 * There should be simple code examples for the user to learn how to interact with the software.
 * Good grammar and punctuation are always nice, but not a big deal.
 * Repetition is generally okay because it helps teach and reaffirms what the user knows.
+* When describing nodes try to link to the page in the manual that has full text for the node and can give some more information
+    * Such as using the syntax of:
+```
+https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/6322994103e27d9176d5b10c/original/main-supporting-information.pdf#page=<PAGE NUMBER>
+```        
 
 
 ### Good Examples
