@@ -16,6 +16,8 @@
 * Things that should get users attention should be get the users attention such as using Warning or other widgets.
 * There should be bullet/numbered lists where possible as they are easy to glance and grasp.
 * There should be simple code examples for the user to learn how to interact with the software.
+* Variable names can sometimes be confusing for a first time user because they are unsure if `data_object` is functionality or just a plain variable we made up for the example.
+    * Try to use my_data_object to show that it is just an example.
 * Good grammar and punctuation are always nice, but not a big deal.
 * Repetition is generally okay because it helps teach and reaffirms what the user knows.
 * When describing nodes try to link to the page in the manual that has full text for the node and can give some more information
@@ -27,14 +29,12 @@ https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/632299
 
 ### Good Examples
 * Google has some of the best documentation.
-* [Google Maps API documentation](https://developers.google.com/maps/documentation/javascript/adding-a-google-map)
-* [Gmail Documentation](https://support.google.com/mail/answer/2819488?hl=en&co=GENIE.Platform%3DDesktop)
+    * [Google Maps API documentation](https://developers.google.com/maps/documentation/javascript/adding-a-google-map)
+    * [Gmail Documentation](https://support.google.com/mail/answer/2819488?hl=en&co=GENIE.Platform%3DDesktop)
 * [Django Documentation](https://docs.djangoproject.com/en/4.1/intro/tutorial01/)
-* Variable names can sometimes be confusing for a first time user because they are unsure if data_object is something we have or just a plain variable we made up for the example.
-* Try to use my_data_object to show that it is just an example.
 * [React Native Documentation](https://reactnative.dev/docs/button)
 * [Digital Ocean Django deployment documentation](https://docs.digitalocean.com/tutorials/app-deploy-django-app/)
-* [Java Docs are okay](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html)
+* [Java Docs](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html) can be good too.
 
 
 <br />
