@@ -23,7 +23,7 @@
 * When describing nodes try to link to the page in the manual that has full text for the node and can give some more information
     * Such as using the syntax of:
 ```
-https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/6322994103e27d9176d5b10c/original/main-supporting-information.pdf#page=<PAGE NUMBER>
+https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_si_001.pdf#page=<PAGE NUMBER>
 ```        
 
 
