@@ -1,0 +1,64 @@
+# Documentation
+
+## Suggestions
+
+* Documentation should be concise as long walls of text creates bad UX.
+* Language should be simple, explicit, and unmistakable.
+* Documentation uses simple vocabulary to avoid confusion.
+* Every page is consistent.
+    * Consistency makes finding information very easy and clean.
+* The navigation should be easy to see.
+    * Long or wordy navigations makes it harder to navigate through.
+* Sections should be clearly labeled as what they are
+* It should not overwhelm the user with unnecessary information.
+* There should be pictures, icons, and notes where available to walk the user through the software.
+* User should find everything they need from a simple glance.
+* Things that should get users attention should be get the users attention such as using Warning or other widgets.
+* There should be bullet/numbered lists where possible as they are easy to glance and grasp.
+* There should be simple code examples for the user to learn how to interact with the software.
+* Good grammar and punctuation are always nice, but not a big deal.
+* Repetition is generally okay because it helps teach and reaffirms what the user knows.
+
+
+### Good Examples
+* Google has some of the best documentation.
+* [Google Maps API documentation](https://developers.google.com/maps/documentation/javascript/adding-a-google-map)
+* [Gmail Documentation](https://support.google.com/mail/answer/2819488?hl=en&co=GENIE.Platform%3DDesktop)
+* [Django Documentation](https://docs.djangoproject.com/en/4.1/intro/tutorial01/)
+* Variable names can sometimes be confusing for a first time user because they are unsure if data_object is something we have or just a plain variable we made up for the example.
+* Try to use my_data_object to show that it is just an example.
+* [React Native Documentation](https://reactnative.dev/docs/button)
+* [Digital Ocean Django deployment documentation](https://docs.digitalocean.com/tutorials/app-deploy-django-app/)
+* [Java Docs are okay](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html)
+
+
+<br />
+<br />
+
+## Technologies Used
+* The documentation for [Python-SDK](https://github.com/C-Accel-CRIPT/Python-SDK) utilizes [Material MKDocs](https://squidfunk.github.io/mkdocs-material/).
+
+## CI/CD
+The GitHub workflow file for building of the docs and pushing it to gh-pages can be found in _.github/workflows/docs.yml_, it largely comes from the [Material MkDocs documentation regarding CI/CD](https://squidfunk.github.io/mkdocs-material/publishing-your-site/#with-github-actions)
+
+
+## Files
+* **_mkdocs.yml_**
+  * Contains settings, plugins, theme that is used throughout the documentation
+  * Contains the navigation for the whole documentation
+* **_requirements_docs.txt_**
+  * Contains all python packages needed for the documentation
+  * GitHub actions installs all requirements.txt whenever triggered
+* **_docs/_**
+  * Contains all the documentation written in markdown and html
+  * Colors, icons, diagram, charts can be a helpful way of explaining concepts
+* **_docs/stylesheets/extra.css_**
+  * Contains the css that every page has
+
+## Running Docs Server Locally
+
+To run mkdocs locally follow these steps:
+1. Install docs dependencies
+   * `pip install -r requirements_docs.txt`
+2. Start server
+   * in the terminal type: `mkdocs serve`
