@@ -12,13 +12,10 @@
 ## Create a Pypi Release
 1. Checkout to main branch
     1. `git checkout main`
-1. Create virtual environment
-    1. create virtual env: `python -m venv .\venv`
-        1. activate virtual env: `python -m venv .\venv`
-    1. Install dependencies
-        1. `pip install build`
-        1. `pip install twine`
+1. Install dependencies
+    1. `pip install build`
+    1. `pip install twine`
 1. Build the package
-1. `Python -m build`
+    1. `Python -m build`
 1. Deploy with twine
     1. `twine upload dist/*`
