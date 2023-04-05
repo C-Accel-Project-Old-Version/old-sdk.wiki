@@ -20,6 +20,9 @@
     * Try to use my_data_object to show that it is just an example.
 * Good grammar and punctuation are always nice, but not a big deal.
 * Repetition is generally okay because it helps teach and reaffirms what the user knows.
+* You know your documentation is good when you can easily refer to it whenever you or anyone else is lost and it quickly makes everything very clear.
+* Good documentation should be up to date
+    * It would be bad if the documentation is giving the wrong advice and even worse would be if different sources are giving different information because the documentation is outdated.
 * When describing nodes try to link to the page in the manual that has full text for the node and can give some more information
     * Such as using the syntax of:
 ```
