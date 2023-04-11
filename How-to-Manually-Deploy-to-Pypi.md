@@ -1,5 +1,5 @@
 ## Create GitHub Release
-> Merging [develop](https://github.com/C-Accel-CRIPT/Python-SDK/tree/develop) branch to [main](https://github.com/C-Accel-CRIPT/Python-SDK} branch is considered a release
+> Merging [develop](https://github.com/C-Accel-CRIPT/Python-SDK/tree/develop) branch to [main](https://github.com/C-Accel-CRIPT/Python-SDK) branch is considered a release
 1. Clone repo
     1. git clone` CRIPT SDK Repository
 1. Bump the ‘version’ of the SDK within setup.cfg appropriately and in compliance to [Semantic Versioning](https://semver.org/) 
