@@ -13,4 +13,4 @@ Every release should have good clear release notes within the [announcement sect
 and in the [releases section](https://github.com/C-Accel-CRIPT/Python-SDK/releases)
 
 ## Resources
-[Repository best practices](https://docs.github.com/en/repositories/creating-and-managing-repositories/best-practices-for-repositories)
+* [Repository best practices](https://docs.github.com/en/repositories/creating-and-managing-repositories/best-practices-for-repositories)
