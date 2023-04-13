@@ -1,4 +1,4 @@
-# Documentation
+# Code Documentation
 
 ## Suggestions
 
