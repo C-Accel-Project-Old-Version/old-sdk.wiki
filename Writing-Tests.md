@@ -1,0 +1,23 @@
+# Tests
+
+## Best Practices
+
+1. **Write clear and descriptive test names:** The name of the test should describe what is being tested, and it should be easy to understand.
+
+1. **Use test fixtures:** Test fixtures are reusable objects that provide a fixed baseline for testing. They can help reduce code duplication and improve test reliability.
+
+1. **Test edge cases:** Test not only the most common input but also test the edge cases to ensure that the function is working as expected in all possible scenarios.
+
+1. **Keep tests independent:** Each test should be independent and not rely on the state of any other test.
+
+1. **Use assert statements:** Use assert statements to check that the expected output of a function or method matches the actual output.
+
+1. **Use code coverage tools:** Use code coverage tools to ensure that all code paths are tested.
+
+1. **Use test runners:** Use a test runner to automate the execution of tests.
+
+1. **Write tests first:** Follow Test Driven Development (TDD) and write tests before writing the actual implementation code.
+
+1. **Refactor tests:** As your code evolves, make sure to refactor your tests to keep them up to date and maintainable.
+
+1. **Test bugs:** If you just discovered a new bug that was being undetected in the past tests, then write a test for it. This both proves that the bug was fixed and can run in pipelines for future updates to be sure none of them break the code.
