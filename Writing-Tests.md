@@ -13,6 +13,7 @@
 1. **Use assert statements:** Use assert statements to check that the expected output of a function or method matches the actual output.
 
 1. **Use code coverage tools:** Use code coverage tools to ensure that all code paths are tested.
+    * the [CRIPT Python SDK](https://github.com/C-Accel-CRIPT/Python-SDK) uses [coverage.py](https://coverage.readthedocs.io/en/7.2.3/) code coverage tool that comes in the requirements_dev.txt file
 
 1. **Use test runners:** Use a test runner to automate the execution of tests.
 
