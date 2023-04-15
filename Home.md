@@ -5,7 +5,7 @@
 -->
 
 ## How to Contribute
-> Docs to come soon
+> Docs coming soon
 
 ## Note
 There has been a lot of resources and documentation for the repository already created by the CRIPT team. Feel free to update the documentation and make it easy for anyone joining our community!
