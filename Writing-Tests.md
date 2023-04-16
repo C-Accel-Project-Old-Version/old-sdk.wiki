@@ -24,3 +24,6 @@
 1. **Refactor tests:** As your code evolves, make sure to refactor your tests to keep them up to date and maintainable.
 
 1. **Test bugs:** If you just discovered a new bug that was being undetected in the past tests, then write a test for it. This both proves that the bug was fixed and can run in pipelines for future updates to be sure none of them break the code.
+
+## Resources
+* [Software testing description video](https://youtu.be/u6QfIXgjwGQ)
