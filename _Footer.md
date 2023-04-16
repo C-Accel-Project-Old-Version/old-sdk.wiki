@@ -4,7 +4,6 @@
 [CRIPT Python SDK GitHub](https://github.com/C-Accel-CRIPT/Python-SDK) |
 [CRIPT Python Package Pypi](https://pypi.org/project/cript/)
 -->
-
 <!--
 <div align="center">
   <a href="https://criptapp.org">CRIPT Platform</a> |
