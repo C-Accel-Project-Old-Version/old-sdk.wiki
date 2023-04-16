@@ -3,6 +3,8 @@
 ## Best Practices
 
 1. **Write clear and descriptive test names:** The name of the test should describe what is being tested, and it should be easy to understand.
+    * Tests should be written for both what is expected and what is not expected
+    * Tests should have clear docstrings describing the test, what its purpose is, and how the test works
 
 1. **Use test fixtures:** Test fixtures are reusable objects that provide a fixed baseline for testing. They can help reduce code duplication and improve test reliability.
 
