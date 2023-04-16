@@ -1,4 +1,7 @@
-# Tests
+# Software Testing
+
+## Description
+Testing can be a big help in being sure that when we are updating code, we are not breaking any other previous code by mistake.
 
 ## Best Practices
 
