@@ -7,3 +7,5 @@
 ## CodeQL
 
 ## Dependency Scanner
+
+## MKDocs Deployment
