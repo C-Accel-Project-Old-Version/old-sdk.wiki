@@ -70,3 +70,5 @@ To run mkdocs locally follow these steps:
    * `pip install -r requirements_docs.txt`
 2. Start server
    * in the terminal type: `mkdocs serve`
+
+## Conventions
