@@ -71,4 +71,7 @@ To run mkdocs locally follow these steps:
 2. Start server
    * in the terminal type: `mkdocs serve`
 
-## Conventions
+## CI/CD
+within `.github/workflows/docs.yaml` is the workflow to build the documentation from docstrings within src/cript/ and MD files 
+then push to the built html and css to [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch.
+The repository is configured to listen to the [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch for any pushes. Once there has been a push to gh-pages GitHub pages deploys deploys the new changes to the repositories GitHub pages URL
