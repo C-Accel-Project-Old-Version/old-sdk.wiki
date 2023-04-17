@@ -8,4 +8,4 @@
 
 ## Dependency Scanner
 
-## MKDocs Deployment
+## Docs
