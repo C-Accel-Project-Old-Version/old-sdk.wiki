@@ -10,6 +10,8 @@ Testing can be a big help to catch any bugs and for when we are updating code or
     * Tests should have clear **docstrings describing the test**, what its purpose is, and how the test works
     * Tests should have type hinting to keep the code clean and self documenting
 
+1. **Write clean DRY code for test:** if you have the same node/object that needs to be used in multiple tests try creating a fixture for it and put it inside of the conftest.py file to keep the code DRY and reference it in multiple tests as needed. This will make the tests cleaner and easier to update.
+
 1. **Use test fixtures:** Test fixtures are reusable objects that provide a fixed baseline for testing. They can help reduce code duplication and improve test reliability.
 
 1. **Test edge cases:** Test not only the most common input but also test the edge cases to ensure that the function is working as expected in all possible scenarios.
