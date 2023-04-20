@@ -1,18 +1,27 @@
 # How to Contribute
-> Docs coming soon
+In order to contribute or work with CRIPT, it is essential that the [CRIPT data model](https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_si_001.pdf) is understood. 
 
+Within the Python SDK documentation there is also definitions for every node and how they interact with each other, but it is not a substitute for the [CRIPT data model manuscript](https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_si_001.pdf).
+
+> Note: it can be challenging when first reading and encountering the data model and how CRIPT all works together, but the more you work with it the easier it will get.
+
+> More docs coming soon
+
+---
 ## Environment Set up
-* install requirements_dev.txt
+### install requirements_dev.txt
    * the requirements_dev.txt has all the packages that are being used in development
 ```bash
 pip install -r requirements_dev.txt
 ```
 
-* Install CRIPT in editable mode to see all of your changes as you are editing the CRIPT Python SDK
+### Install CRIPT in editable mode 
 ```bash
 pip install -e .
 ```
+This is to see all of your changes to the package as you are editing the CRIPT Python SDK package
 
+---
 ## Resources
 * [Open Source tutorial video by freecodecamp](https://youtu.be/yzeVMecydCE)
 * [Open Source tutorial video by WebDev Simplified](https://youtu.be/GbqSvJs-6W4)
