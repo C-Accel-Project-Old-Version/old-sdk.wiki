@@ -1,3 +1,15 @@
+# Security in the CRIPT Python SDK
+## CI/CD
+The Python SDK implements workflows to check the code for any vulnerabilities and scans packages for any security vulnerabilities as well.
+
+
+It is important to write secure and good code to keep our package vulnerability free.
+
+## Contact
+If you find any security vulnerabilities please refer to the [Python SDK security policy](https://github.com/C-Accel-CRIPT/Python-SDK/security/policy) for further information and who to contact.
+
+
+# Security Best Practices
 ## Passwords
 - everyone should be using a password manager
     - [bitwarden](https://bitwarden.com/) can be a good option
