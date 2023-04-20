@@ -1,16 +1,18 @@
 # How to Contribute
 
-### Learn the Data Model
+## Learn the Data Model
 In order to contribute or work with CRIPT, it is essential that the [CRIPT data model](https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_si_001.pdf) is understood. 
 
 Within the Python SDK documentation there is also definitions for every node and how they interact with each other, but it is not a substitute for the [CRIPT data model manuscript](https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_si_001.pdf).
 
 > Note: it can be challenging when first reading and encountering the data model and how CRIPT all works together, but the more you work with it the easier it will get.
 
-### What can I help with
+---
+
+## What can I help with?
 There is a lot that you can help with and your help is very much appreciated by the CRIPT Python SDK team. There is a lot of places to contribute ranging from fixing a typo in a documentation to implementing a new feature.
 
-#### Issues
+### Issues
 There are a lot of [issues](https://github.com/C-Accel-CRIPT/Python-SDK/issues) that are created as the Python SDK continues to be developed and used. Those issues can range anywhere from questions, user feature requests, or bug reports, any help with finishing those issues would be a greatly appreciated. We try to tag any issues that are good for first time contributors with `good first issue` label, however, if we miss some feel free to label them as you see fit.
 
 > More docs coming soon
