@@ -58,8 +58,9 @@ The GitHub workflow file for building of the docs and pushing it to gh-pages can
   * Contains all python packages needed for the documentation
   * GitHub actions installs all requirements.txt whenever triggered
 * **_docs/_**
-  * Contains all the documentation written in markdown and html
+  * Can contain documentation written in markdown and html
   * Colors, icons, diagram, charts can be a helpful way of explaining concepts
+  * in majority of places it is `::: cript.nodes.primary_nodes.project` which means to get the documentation from the docstrings of that file
 * **_docs/stylesheets/extra.css_**
   * Contains the css that every page has
 
