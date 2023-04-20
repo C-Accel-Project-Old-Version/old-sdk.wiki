@@ -1,9 +1,15 @@
 # Security in the CRIPT Python SDK
+
+It is important to write secure and good code to keep our package vulnerability free.
+
+## Review Process
+Within the pull request review process developers do and continue to be encouraged to look for any security issues/vulnerabilities with the new code being introduced to the project
+
 ## CI/CD
 The Python SDK implements workflows to check the code for any vulnerabilities and scans packages for any security vulnerabilities as well.
 
-
-It is important to write secure and good code to keep our package vulnerability free.
+## API
+Lastly the API also has validation and security in place as well to validate input and output as another layer of protection
 
 ## Contact
 If you find any security vulnerabilities please refer to the [Python SDK security policy](https://github.com/C-Accel-CRIPT/Python-SDK/security/policy) for further information and who to contact.
