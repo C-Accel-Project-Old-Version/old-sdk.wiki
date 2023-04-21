@@ -15,6 +15,8 @@ Lastly the API also has validation and security in place as well to validate inp
 If you find any security vulnerabilities please refer to the [Python SDK security policy](https://github.com/C-Accel-CRIPT/Python-SDK/security/policy) for further information and who to contact.
 
 
+<br /> <br />
+
 # Security Best Practices
 ## Passwords
 - everyone should be using a password manager
