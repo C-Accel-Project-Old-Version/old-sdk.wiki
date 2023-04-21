@@ -15,7 +15,8 @@ There is a lot that you can help with and your help is very much appreciated by 
 ### Issues
 There are a lot of [issues](https://github.com/C-Accel-CRIPT/Python-SDK/issues) that are created as the Python SDK continues to be developed and used. Those issues can range anywhere from questions, user feature requests, or bug reports, any help with finishing those issues would be a greatly appreciated. We try to tag any issues that are good for first time contributors with `good first issue` label, however, if we miss some feel free to label them as you see fit.
 
-> More docs coming soon
+### Documentation
+Creating the perfect documentation is always a challenge and something that we strive to perfect. If something is confusing to you or you wish there was more detailed documentation for it, feel free to make your desired updates and create a pull request for it. If you find any typos within the documentation as you are reading or something doesn't look right feel free to make a pull request for it. Documentation is one of the best ways to get your feet wet and start contributing.
 
 ---
 ## Environment Set up
