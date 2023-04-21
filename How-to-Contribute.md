@@ -19,7 +19,7 @@ There are a lot of [issues](https://github.com/C-Accel-CRIPT/Python-SDK/issues) 
 Creating the perfect documentation is always a challenge and something that we strive to perfect. If something is confusing to you or you wish there was more detailed documentation for it, feel free to make your desired updates and create a pull request for it. If you find any typos within the documentation as you are reading or something doesn't look right feel free to make a pull request for it. Documentation is one of the best ways to get your feet wet and start contributing.
 
 ---
-## Environment Set up
+## Environment Setup
 ### install requirements_dev.txt
    * the requirements_dev.txt has all the packages that are being used in development
 ```bash
