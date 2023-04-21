@@ -10,7 +10,7 @@ The Python SDK repository is meant to be user driven community with the help of 
 We want to hear from all of our users as to what they want and how they are using the Python SDK within their newest research!
 
 This is a great place for users to start [discussions, polls, and show off their newest awesome creations](https://github.com/C-Accel-CRIPT/Python-SDK/discussions). 
-If you have a question and are unsure about something, pop it in the [Q&A section](https://github.com/C-Accel-CRIPT/Python-SDK/discussions/categories/q-a), if you think a feature would be really cool to have, make a request for it in the [issues section](https://github.com/C-Accel-CRIPT/Python-SDK/issues), the sky is the limit and the road ahead is endless.
+If you have a question and are unsure about something 🤔, pop it in the [Q&A section](https://github.com/C-Accel-CRIPT/Python-SDK/discussions/categories/q-a), if you think a feature 💡 would be really cool to have, make a request for it in the [issues section](https://github.com/C-Accel-CRIPT/Python-SDK/issues), the sky is the limit and the road ahead is endless 🗺️ 🧭 ☀️ 🌒🚀
 
 ## Mission
 Please refer to [Python SDK goals](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Python-SDK-Goals) page for what the Python SDK strives to be. 
