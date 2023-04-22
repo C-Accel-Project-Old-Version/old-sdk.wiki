@@ -18,4 +18,6 @@ Please refer to [Python SDK goals](https://github.com/C-Accel-CRIPT/Python-SDK/w
 ## Note
 There has been a lot of resources and documentation for the repository already created by the CRIPT team. Feel free to update the documentation and make it easy for anyone joining our community!
 
-Good documentation rules! 👍 💯 🥇 
+Good documentation rules! 👍 💯 🥇
+
+If you find this project helpful, please give it a star! ⭐ 
