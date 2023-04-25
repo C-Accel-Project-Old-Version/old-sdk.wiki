@@ -5,6 +5,9 @@ Testing can be a big help to catch any bugs and for when we are updating code or
 
 ## Simple vs Complex Node Fixtures
 
+
+---
+
 ## Best Practices
 
 1. **Write clear and descriptive test names:** The name of the test should describe what is being tested, and it should be easy to understand.
