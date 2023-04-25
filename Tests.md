@@ -5,8 +5,15 @@ Testing can be a big help to catch any bugs and for when we are updating code or
 
 ## Simple vs Complex Node Fixtures
 
+### Simple Node Fixtures
+Are nodes with just the required arguments and nothing more keeping them very simple
 
----
+### Complex Node Fixtures
+Are nodes with all possible required arguments making them as big as possible
+
+
+
+<br/> <br/>
 
 ## Best Practices
 
