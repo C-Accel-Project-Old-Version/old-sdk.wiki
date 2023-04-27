@@ -17,4 +17,4 @@ The repository is configured to listen to the [gh-pages](https://github.com/C-Ac
 
 The workflow closely follows [Material MKDocs documentation](https://squidfunk.github.io/mkdocs-material/publishing-your-site/#github-pages).
 
-refer to [documentation wiki page](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Documentation#cicd-1) for more information
+Refer to [documentation wiki page](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Documentation#cicd-1) for more information
