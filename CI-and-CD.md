@@ -8,9 +8,9 @@ On each PR Pytest is ran to check the output of the code.
 [CodeQL](https://docs.github.com/en/code-security/code-scanning/automatically-scanning-your-code-for-vulnerabilities-and-errors/about-code-scanning-with-codeql) helps report any vulnerabilities within the code base to keep our code secure.
 
 ## Dependency Scanner
-[dependency scanner](https://github.com/actions/dependency-review-action) checks any dependencies that we are using for any vulnerabilities, to be sure we are not introducing any vulnerabilities into the users computer through our code or any package that we are using.
+[Dependency scanner](https://github.com/actions/dependency-review-action) checks any dependencies that we are using for any vulnerabilities, to be sure we are not introducing any vulnerabilities into the users computer through our code or any package that we are using.
 
 ## Docs
-within `.github/workflows/docs.yaml` is the workflow to build the documentation from docstrings within src/cript/ and MD files 
+Within `.github/workflows/docs.yaml` is the workflow to build the documentation from docstrings within src/cript/ and MD files 
 then push to the built html and css to [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch.
 The repository is configured to listen to the [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch for any pushes. Once there has been a push to gh-pages GitHub pages deploys deploys the new changes to the repositories GitHub pages URL. The workflow closely follows [Material MKDocs documentation](https://squidfunk.github.io/mkdocs-material/publishing-your-site/#github-pages). Refer to [documentation wiki page](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Documentation#cicd-1) for more information
