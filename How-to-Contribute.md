@@ -33,6 +33,12 @@ pip install -e .
 This is to see all of your changes to the package as you are editing the CRIPT Python SDK package
 
 ---
+## We Want to Give You Credit for Your Contribution
+
+When you contribute to the CRIPT Python SDK repository please be sure to put your name in the `CONTRIBUTORS.md` to be recognized. 
+Your contributions are also recognized within GitHub as well.
+
+---
 ## Resources
 * [Open Source tutorial video by freecodecamp](https://youtu.be/yzeVMecydCE)
 * [Open Source tutorial video by WebDev Simplified](https://youtu.be/GbqSvJs-6W4)
