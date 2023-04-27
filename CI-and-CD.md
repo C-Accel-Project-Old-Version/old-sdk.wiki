@@ -13,8 +13,4 @@ On each PR Pytest is ran to check the output of the code.
 ## Docs
 within `.github/workflows/docs.yaml` is the workflow to build the documentation from docstrings within src/cript/ and MD files 
 then push to the built html and css to [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch.
-The repository is configured to listen to the [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch for any pushes. Once there has been a push to gh-pages GitHub pages deploys deploys the new changes to the repositories GitHub pages URL.
-
-The workflow closely follows [Material MKDocs documentation](https://squidfunk.github.io/mkdocs-material/publishing-your-site/#github-pages).
-
-Refer to [documentation wiki page](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Documentation#cicd-1) for more information
+The repository is configured to listen to the [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch for any pushes. Once there has been a push to gh-pages GitHub pages deploys deploys the new changes to the repositories GitHub pages URL. The workflow closely follows [Material MKDocs documentation](https://squidfunk.github.io/mkdocs-material/publishing-your-site/#github-pages). Refer to [documentation wiki page](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Documentation#cicd-1) for more information
