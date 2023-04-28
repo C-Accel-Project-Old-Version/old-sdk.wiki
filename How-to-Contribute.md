@@ -1,11 +1,14 @@
 # How to Contribute
 
-## Learn the Data Model
+## The Data Model
 In order to contribute or work with CRIPT, it is essential that the [CRIPT data model](https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_si_001.pdf) is understood. 
 
 Within the Python SDK documentation there is also definitions for every node and how they interact with each other, but it is not a substitute for the [CRIPT data model manuscript](https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_si_001.pdf).
 
 > Note: it can be challenging when first reading and encountering the data model and how CRIPT all works together, but the more you work with it the easier it will get.
+
+### Examples
+There many different kinds of examples built for CRIPT ranging from CRIPT graphs showing how nodes interact with each other to CRIPT Python and TypeScript scripts. All CRIPT resources are located at [CRIPTScripts.org](https://criptscripts.org)
 
 ---
 
