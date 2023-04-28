@@ -12,8 +12,8 @@ There many different kinds of examples built for CRIPT ranging from CRIPT graphs
 
 ---
 
-## What can I help with?
-There is a lot that you can help with and your help is very much appreciated by the CRIPT Python SDK team. There is a lot of places to contribute ranging from fixing a typo in a documentation to implementing a new feature.
+## Where to Contribute
+There is a lot that you can help with and your help is very much appreciated. There is a lot of places to contribute ranging from fixing a typo in a documentation to implementing a new feature.
 
 ### Issues
 There are a lot of [issues](https://github.com/C-Accel-CRIPT/Python-SDK/issues) that are created as the Python SDK continues to be developed and used. Those issues can range anywhere from questions, user feature requests, or bug reports, any help with finishing those issues would be a greatly appreciated. We try to tag any issues that are good for first time contributors with `good first issue` label, however, if we miss some feel free to label them as you see fit.
