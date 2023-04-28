@@ -102,7 +102,7 @@ def simple_reference() -> None:
 #### Complex Reference Node
 
 ```python
-
+@pytest.fixture(scope="function")
 def test_complex_reference() -> None:
     """
    complex reference node with all optional parameters
