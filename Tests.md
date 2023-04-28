@@ -3,17 +3,151 @@
 ## Description
 Testing can be a big help to catch any bugs and for when we are updating code or refactoring to be sure we are not breaking any other previous code by mistake.
 
+## Test Files
+* All tests can be found in the root directory within the `tests/` folder.
+* Tests are grouped and have a similar directory structure as `src/cript/` to be easily found.
+* All test files begin with the word test because by default [Pytest](https://docs.pytest.org/en/7.2.x/) automatically discovers and runs any file with names that start with test and contain test functions or classes.
+* The CRIPT Python SDK uses [Pytest](https://docs.pytest.org/en/7.2.x/) for all of its testing needs.
+* Tests also use [fixtures](https://docs.pytest.org/en/6.2.x/fixture.html) to keep the code clean, not repeat code, and make it easy to update and maintain.
+* Each function should be [self-documenting](https://en.wikipedia.org/wiki/Self-documenting_code), have an easy to understand name, minimal docstrings telling the programmers what is the aim of this test, and comments if needed to make the test/code clearer
+    * Programmers are also encouraged to use [type hinting](https://docs.python.org/3/library/typing.html), but it is not required
+
+### Example
+
+```python
+
+def test_complex_reference() -> None:
+    """
+    tests that a complex reference node with all possible optional parameters can be made
+    """
+
+    # reference attributes
+    reference_type = "journal_article"
+    title = "'Living' Polymers"
+    authors = ["Dylan J. Walsh", "Bradley D. Olsen"]
+    journal = "Nature"
+    publisher = "Springer"
+    year = 2019
+    volume = 3
+    issue = 5
+    pages = [123, 456, 789]
+    doi = "10.1038/1781168a0"
+    issn = "1476-4687"
+    arxiv_id = "1501"
+    pmid = 12345678
+    website = "https://criptapp.org"
+
+    # create complex reference node
+    my_reference = cript.Reference(
+        type=reference_type,
+        title=title,
+        authors=authors,
+        journal=journal,
+        publisher=publisher,
+        year=year,
+        volume=volume,
+        issue=issue,
+        pages=pages,
+        doi=doi,
+        issn=issn,
+        arxiv_id=arxiv_id,
+        pmid=pmid,
+        website=website,
+    )
+
+    # assertions
+    assert isinstance(my_reference, cript.Reference)
+    assert my_reference.type == reference_type
+    assert my_reference.title == title
+    assert my_reference.authors == authors
+    assert my_reference.journal == journal
+    assert my_reference.publisher == publisher
+    assert my_reference.year == year
+    assert my_reference.volume == volume
+    assert my_reference.issue == issue
+    assert my_reference.pages == pages
+    assert my_reference.doi == doi
+    assert my_reference.issn == issn
+    assert my_reference.arxiv_id == arxiv_id
+    assert my_reference.pmid == pmid
+    assert my_reference.website == website
+```
+
 ## Simple vs Complex Node Fixtures
 
 ### Simple Node Fixtures
-Are nodes with just the required arguments and nothing more keeping them very simple
+* Are nodes with just the required arguments and nothing more keeping them very simple
 
 ### Complex Node Fixtures
-Are nodes with all possible required arguments making them as big as possible
+* Are nodes with all possible required arguments making them as big as possible
+
+### Example
+
+#### Simple Reference Node
+```python
+@pytest.fixture(scope="function")
+def simple_reference() -> None:
+    """
+    simple reference node with only minimal arguments
+    """
+    my_reference_type = "journal_article"
+    my_reference_title = "'Living' Polymers"
+
+    my_reference = cript.Reference(type=my_reference_type, title=my_reference_title)
+
+    return my_reference
+```
 
 
+#### Complex Reference Node
 
-<br/> <br/>
+```python
+
+def test_complex_reference() -> None:
+    """
+   complex reference node with all optional parameters
+    """
+
+    # reference attributes
+    reference_type = "journal_article"
+    title = "'Living' Polymers"
+    authors = ["Dylan J. Walsh", "Bradley D. Olsen"]
+    journal = "Nature"
+    publisher = "Springer"
+    year = 2019
+    volume = 3
+    issue = 5
+    pages = [123, 456, 789]
+    doi = "10.1038/1781168a0"
+    issn = "1476-4687"
+    arxiv_id = "1501"
+    pmid = 12345678
+    website = "https://criptapp.org"
+
+    # create complex reference node
+    my_reference = cript.Reference(
+        type=reference_type,
+        title=title,
+        authors=authors,
+        journal=journal,
+        publisher=publisher,
+        year=year,
+        volume=volume,
+        issue=issue,
+        pages=pages,
+        doi=doi,
+        issn=issn,
+        arxiv_id=arxiv_id,
+        pmid=pmid,
+        website=website,
+    )
+
+    return my_reference
+```
+
+---
+
+<br />
 
 ## Best Practices
 
