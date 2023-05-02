@@ -67,10 +67,15 @@ The GitHub workflow file for building of the docs and pushing it to gh-pages can
 ## Running Docs Server Locally
 
 To run mkdocs locally follow these steps:
-1. Install docs dependencies
+1. Clone [the CRIPT Python SDK repository](https://github.com/C-Accel-CRIPT/Python-SDK)
+1. create and activate your virtual env
+1. install this repository
+    * `pip install -e .`
+1. Install documentation dependencies
    * `pip install -r requirements_docs.txt`
 2. Start server
-   * in the terminal type: `mkdocs serve`
+   1. in the terminal type: `mkdocs serve`
+   1. which should show in the terminal that documentations server is running on `http://127.0.0.1:8000/`
 
 ## CI/CD
 within `.github/workflows/docs.yaml` is the workflow to build the documentation from docstrings within src/cript/ and MD files 
