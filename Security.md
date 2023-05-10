@@ -16,8 +16,9 @@ If you find any security vulnerabilities please refer to the [Python SDK securit
 
 
 <br /> <br />
+---
 
-# Security Best Practices
+# General Security Best Practices
 ## Passwords
 - everyone should be using a password manager
     - [bitwarden](https://bitwarden.com/) can be a good option
