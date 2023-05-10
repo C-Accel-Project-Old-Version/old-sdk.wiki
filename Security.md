@@ -3,7 +3,7 @@
 It is important to write secure and good code to keep our package vulnerability free.
 
 ## Review Process
-Within the pull request review process developers do and continue to be encouraged to look for any security issues/vulnerabilities with the new code being introduced to the project
+Within the pull request review process, developers do and continue to be encouraged to look for any security issues/vulnerabilities with the new code being introduced to the project
 
 ## CI/CD
 The Python SDK implements workflows to check the code for any vulnerabilities and scans packages for any security vulnerabilities as well.
