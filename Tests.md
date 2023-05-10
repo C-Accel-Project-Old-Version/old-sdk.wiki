@@ -3,7 +3,7 @@
 ## Description
 Testing can be a big help to catch any bugs and for when we are updating code or refactoring to be sure we are not breaking any other previous code by mistake.
 
-## Test Files
+## Python Test Files
 * All tests can be found in the root directory within the `tests/` folder.
 * Tests are grouped and have a similar directory structure as `src/cript/` to be easily found.
 * All test files begin with the word test because by default [Pytest](https://docs.pytest.org/en/7.2.x/) automatically discovers and runs any file with names that start with test and contain test functions or classes.
@@ -144,6 +144,13 @@ def test_complex_reference() -> None:
 
     return my_reference
 ```
+
+---
+
+## Testing with Temporary Files
+There are many places that to complete a test it requires a file to be uploaded, downloaded, etc. to be sure that the program is working as intended.
+
+For the places that a file is needed it is best to not hardcode some file path or some web path, but instead use a [temporary file](https://docs.python.org/3/library/tempfile.html). Using a [temporary file](https://docs.python.org/3/library/tempfile.html) has an advantage that the test will run regardless of what machine the test is on.
 
 ---
 
