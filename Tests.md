@@ -150,7 +150,7 @@ def test_complex_reference() -> None:
 ## Testing with Temporary Files
 There are many places that to complete a test it requires a file to be uploaded, downloaded, etc. to be sure that the program is working as intended.
 
-For the places that a file is needed it is best to not hardcode some file path or some web path, but instead use a [temporary file](https://docs.python.org/3/library/tempfile.html). Using a [temporary file](https://docs.python.org/3/library/tempfile.html) has an advantage that the test will run regardless of what machine the test is on.
+For the places that a file is needed it is best to not hardcode some file path or some web path, but instead use a [temporary file](https://docs.python.org/3/library/tempfile.html). Using a [temporary file](https://docs.python.org/3/library/tempfile.html) has an advantage that the test will run regardless of what machine the test is on and is operating system platform-independent and can be ran on any operating system without a problem.
 
 ---
 
