@@ -1,6 +1,8 @@
 ## Trunk
 Keeps our code clean, formatted correctly, finds any unused variables, etc.
 
+
+
 ## Pytest
 On each PR Pytest is ran to check the output of the code.
 
