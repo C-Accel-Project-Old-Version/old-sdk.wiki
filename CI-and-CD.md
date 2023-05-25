@@ -1,7 +1,10 @@
 ## Trunk
 Keeps our code clean, formatted correctly, finds any unused variables, etc.
 
+For the developmet, we are using [trunk.io](https://trunk.io) to achieve a consistent coding style, keeps our code clean, formatted correctly, finds any unused variables, spell checking, and more.
 
+You can run `./trunk fmt` to auto-format your contributions and `./trunk check` to verify your contribution complies with our standard via trunk.
+We will run the same test automatically before we are able to merge the code.
 
 ## Pytest
 On each PR Pytest is ran to check the output of the code.
