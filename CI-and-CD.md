@@ -11,6 +11,15 @@ If you are using Windows, be sure to run `trunk fmt` through WSL terminal.
 ## Pytest
 On each PR Pytest is ran to check the output of the code.
 
+## Pytest Code Coverage
+* Using [pytest code coverage](https://coverage.readthedocs.io/en/7.2.7/) to see how much of the code the tests cover and it will fail if it is less than the expected `90%`
+
+## Mypy
+Using [mypy](https://mypy.readthedocs.io/en/stable/) to test on every push and PR to check that the types are all working and logical
+
+## Doctests
+using [Pytest doctest module](https://docs.pytest.org/en/7.1.x/how-to/doctest.html) to check that all the documentation code tests are working correctly
+
 ## CodeQL
 [CodeQL](https://docs.github.com/en/code-security/code-scanning/automatically-scanning-your-code-for-vulnerabilities-and-errors/about-code-scanning-with-codeql) helps report any vulnerabilities within the code base to keep our code secure.
 
