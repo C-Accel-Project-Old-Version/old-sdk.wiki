@@ -15,10 +15,13 @@ On each PR Pytest is ran to check the output of the code.
 * Using [pytest code coverage](https://coverage.readthedocs.io/en/7.2.7/) to see how much of the code the tests cover and it will fail if it is less than the expected `90%`
 
 ## Mypy
-Using [mypy](https://mypy.readthedocs.io/en/stable/) to test on every push and PR to check that the types are all working and logical
+Using [mypy](https://mypy.readthedocs.io/en/stable/) to test on every push and PR to check that the types are all working and logical. It acts as one more layer of protection for our code. Only testing on ubuntu with Python 3.7 (minimum python version) and 3.11 (highest python version) to check everything works fine. 
 
 ## Doctests
 using [Pytest doctest module](https://docs.pytest.org/en/7.1.x/how-to/doctest.html) to check that all the documentation code tests are working correctly
+
+## Documentation Build Tests
+Tests that the documentation can be built correctly on every PR because refactoring or changing code can sometimes create issues where the documentation build fail and we never know it until we encounter the error.
 
 ## CodeQL
 [CodeQL](https://docs.github.com/en/code-security/code-scanning/automatically-scanning-your-code-for-vulnerabilities-and-errors/about-code-scanning-with-codeql) helps report any vulnerabilities within the code base to keep our code secure.
