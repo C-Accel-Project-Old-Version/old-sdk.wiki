@@ -21,3 +21,6 @@ Overall, type hints can be a valuable tool for improving the quality, documentat
     * To check the static typings of the variables and method/function return types
 * [beartype](https://github.com/beartype/beartype)
     * To check runtime types. This package essentially adds a layer of protection for the user that if they pass in a wrong variable type to a function, it will immediately catch it and give an error to the user making it easier to debug what went wrong.
+
+## GitHub CI
+We also have a mypy CI check that runs mypy and catches any possible errors during PRs
