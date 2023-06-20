@@ -155,7 +155,12 @@ For the places that a file is needed it is best to not hardcode some file path o
 ---
 ## Integration Tests with Python SDK and API
 
-> coming soon...
+The strategy for integration tests are basically to do CRUD operation for every primary node, sub-objects, and supporting nodes. We basically create a node with minimal amounts it needs to be valid, save it to API, get it from API, and check that it is the same as the one posted.
+
+> Note: This indirectly tests the `cript.API.search(...)` method as well when we are searching by `EXACT_NAME` within the API
+
+
+> more coming soon...
 
 ---
 
