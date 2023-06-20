@@ -8,6 +8,12 @@ We will run the same test automatically before we are able to merge the code.
 
 If you are using Windows, be sure to run `trunk fmt` through WSL terminal.
 
+### Yamllint
+> documentation coming soon...
+
+### Markdown lint
+> documentation coming soon...
+
 ### isort
 Our Trunk CI includes [isort](https://pycqa.github.io/isort/) to catch any imports into our Python files that can be optimized, or if there are any unnecessary imports that are not being used within the code.
 
