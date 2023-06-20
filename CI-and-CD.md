@@ -14,8 +14,12 @@ If you are using Windows, be sure to run `trunk fmt` through WSL terminal.
 ### Markdown lint
 > documentation coming soon...
 
+
+### Python Black Formatter
+Formatting our Python code with [black](https://black.readthedocs.io/en/stable/)
+
 ### isort
-Our Trunk CI includes [isort](https://pycqa.github.io/isort/) to catch any imports into our Python files that can be optimized, or if there are any unnecessary imports that are not being used within the code.
+Our Trunk CI includes [isort](https://pycqa.github.io/isort/) to catch any imports into our Python files that can be optimized, or if there are any unnecessary imports that are not being used within the code or any variables that are unneeded and unused.
 
 ### cspell
 As part of the CI checks in the trunk CI, we utilize [cspell](https://cspell.org/) to perform spell checking. It scans our code, comments, and docstrings for spelling errors. This feature is highly valuable as it helps us catch any spelling mistakes and ensures that our documentation remains free from spelling errors (including docstrings that are converted into documentation).
@@ -32,6 +36,10 @@ There are some places where we don't want formatting because the formatting is v
        # block of code that I want cspell to ignore and not do spelling checks on
     # trunk-ignore-end(cspell)
 ```
+
+### Merge Queue
+
+If trunk catches any errors it will let us know within our CI, and we can easily fix it within `trunk fmt`
 
 <br />
 
