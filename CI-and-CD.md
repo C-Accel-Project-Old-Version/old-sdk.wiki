@@ -8,6 +8,22 @@ We will run the same test automatically before we are able to merge the code.
 
 If you are using Windows, be sure to run `trunk fmt` through WSL terminal.
 
+### Cspell
+one of the CI checks within trunk CI includes spell checking with [cspell](https://cspell.org/) for spelling errors within our code, comments, and docstrings. This can be very helpful in catching any silly errors and prevent spelling errors within our documentation (docstrings that get converted to documentation).
+
+#### Configuration
+within `.trunk/configs/.cspell.json` is a JSON file with a list of all words we added to its dictionary and therefor ignores.
+
+### Trunk Ignore
+There are some places where we don't want formatting because the formatting is very sensitive and changing it can create errors or just doesn't make sense. For those places, we tell trunk to ignore that block and the specific formatter it should ignore for it
+
+```python
+    # trunk-ignore-begin(cspell)
+       # block of code that I want cspell to ignore and not do spelling checks on
+    # trunk-ignore-end(cspell)
+```
+
+
 ## Pytest
 On each PR Pytest is ran to check the output of the code.
 
