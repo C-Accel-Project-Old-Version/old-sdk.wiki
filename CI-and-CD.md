@@ -30,6 +30,7 @@ There are some places where we don't want formatting because the formatting is v
 
 > Big thanks to [@InnocentBug](https://github.com/InnocentBug) to setting up all of the trunk CI checks and configurations for our project! 🎉
 
+<br />
 
 ## Pytest
 On each PR Pytest is ran to check the output of the code.
