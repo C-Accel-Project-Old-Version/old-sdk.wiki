@@ -11,11 +11,12 @@ If you are using Windows, be sure to run `trunk fmt` through WSL terminal.
 ### isort
 Our Trunk CI includes [isort](https://pycqa.github.io/isort/) to catch any imports into our Python files that can be optimized, or if there are any unnecessary imports that are not being used within the code.
 
-### Cspell
-one of the CI checks within trunk CI includes spell checking with [cspell](https://cspell.org/) for spelling errors within our code, comments, and docstrings. This can be very helpful in catching any silly errors and prevent spelling errors within our documentation (docstrings that get converted to documentation).
+### cspell
+As part of the CI checks in the trunk CI, we utilize [cspell](https://cspell.org/) to perform spell checking. It scans our code, comments, and docstrings for spelling errors. This feature is highly valuable as it helps us catch any spelling mistakes and ensures that our documentation remains free from spelling errors (including docstrings that are converted into documentation).
 
 #### Configuration
 within `.trunk/configs/.cspell.json` is a JSON file with a list of all words we added to its dictionary and therefor ignores.
+
 
 ### Trunk Ignore
 There are some places where we don't want formatting because the formatting is very sensitive and changing it can create errors or just doesn't make sense. For those places, we tell trunk to ignore that block and the specific formatter it should ignore for it
