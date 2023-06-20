@@ -8,6 +8,9 @@ We will run the same test automatically before we are able to merge the code.
 
 If you are using Windows, be sure to run `trunk fmt` through WSL terminal.
 
+### isort
+Our Trunk CI includes [isort](https://pycqa.github.io/isort/) to catch any imports into our Python files that can be optimized, or if there are any unnecessary imports that are not being used within the code.
+
 ### Cspell
 one of the CI checks within trunk CI includes spell checking with [cspell](https://cspell.org/) for spelling errors within our code, comments, and docstrings. This can be very helpful in catching any silly errors and prevent spelling errors within our documentation (docstrings that get converted to documentation).
 
@@ -22,6 +25,10 @@ There are some places where we don't want formatting because the formatting is v
        # block of code that I want cspell to ignore and not do spelling checks on
     # trunk-ignore-end(cspell)
 ```
+
+<br />
+
+> Big thanks to [@InnocentBug](https://github.com/InnocentBug) to setting up all of the trunk CI checks and configurations for our project! 🎉
 
 
 ## Pytest
