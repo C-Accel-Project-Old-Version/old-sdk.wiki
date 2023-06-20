@@ -48,6 +48,8 @@ On each PR Pytest is ran to check the output of the code.
 ## Mypy
 Using [mypy](https://mypy.readthedocs.io/en/stable/) to test on every push and PR to check that the types are all working and logical. It acts as one more layer of protection for our code. Only testing on ubuntu with Python 3.7 (minimum python version) and 3.11 (highest python version) to check everything works fine. 
 
+Any place that we were unsure of the correct typing or if type checking was not applicable we added `# type: ignore` for mypy to ignore that part of the code. However, it is always more ideal to be able to have typings for everything within our code and not use `# type: ignore` anywhere and we are striving for that!
+
 ## Doctests
 using [Pytest doctest module](https://docs.pytest.org/en/7.1.x/how-to/doctest.html) to check that all the documentation code tests are working correctly
 
