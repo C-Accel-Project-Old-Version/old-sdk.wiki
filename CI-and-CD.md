@@ -51,7 +51,7 @@ If trunk catches any errors it will let us know within our CI, and we can easily
 On each PR Pytest is ran to check the output of the code.
 
 ## Pytest Code Coverage
-* Using [pytest code coverage](https://coverage.readthedocs.io/en/7.2.7/) to see how much of the code the tests cover and it will fail if it is less than the expected `90%`
+Using [pytest code coverage](https://coverage.readthedocs.io/en/7.2.7/) to see how much of the code the tests cover and it will fail if it is less than the expected `90%`
 
 ## Mypy
 Using [mypy](https://mypy.readthedocs.io/en/stable/) to test on every push and PR to check that the types are all working and logical. It acts as one more layer of protection for our code. Only testing on ubuntu with Python 3.7 (minimum python version) and 3.11 (highest python version) to check everything works fine. 
