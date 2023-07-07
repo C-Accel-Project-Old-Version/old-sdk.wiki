@@ -1,4 +1,4 @@
-# Picking a Python Package
+# How to choose a Python Package
 
 ## Caution
 * Use a package only when needed 
