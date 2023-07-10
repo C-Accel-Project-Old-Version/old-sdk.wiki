@@ -76,10 +76,10 @@ def test_complex_reference() -> None:
 ## Simple vs Complex Node Fixtures
 
 ### Simple Node Fixtures
-* Are nodes with just the required arguments and nothing more keeping them very simple
+* Are minimal nodes with just the required arguments and nothing more, keeping them very simple and easy to use for other tests without getting in the way
 
 ### Complex Node Fixtures
-* Are nodes with all possible required arguments making them as big as possible
+* Are maximal nodes with all possible required arguments making them as big as possible to test as much as possible
 
 ### Example
 
