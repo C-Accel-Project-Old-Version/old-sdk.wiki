@@ -1,3 +1,6 @@
+> refer to [JSON DB Schema Discussion question](https://github.com/C-Accel-CRIPT/Python-SDK/discussions/178)
+
+> more documentation coming soon...
 
 ## Resources
 * [What is DB Schema?](https://www.ibm.com/topics/database-schema)
