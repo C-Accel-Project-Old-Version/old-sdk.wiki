@@ -1,3 +1,5 @@
+# Current GitHub Workflow CI/CD 
+
 ## Trunk
 Keeps our code clean, formatted correctly, finds any unused variables, etc.
 
@@ -74,3 +76,7 @@ Tests that the documentation can be built correctly on every PR because refactor
 Within `.github/workflows/docs.yaml` is the workflow to build the documentation from docstrings within src/cript/ and MD files 
 then push to the built html and css to [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch.
 The repository is configured to listen to the [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch for any pushes. Once there has been a push to gh-pages GitHub pages deploys deploys the new changes to the repositories GitHub pages URL. The workflow closely follows [Material MKDocs documentation](https://squidfunk.github.io/mkdocs-material/publishing-your-site/#github-pages). Refer to [documentation wiki page](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Documentation#cicd-1) for more information
+
+# Tips for Writing GitHub Workflow
+* Test GitHub actions locally when possible with [GitHub acts package](https://github.com/nektos/act) to catch syntax and logical errors
+* Write GitHub workflows with [VS Code GitHub actions extension](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions) to catch any syntax errors
