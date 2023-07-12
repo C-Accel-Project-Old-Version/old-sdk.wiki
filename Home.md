@@ -1,6 +1,5 @@
 # Welcome to the CRIPT Python-SDK wiki!
 
-
 <!--
 ![CRIPT_full_logo_colored_transparent](https://user-images.githubusercontent.com/26590757/231247262-14089c82-a6c0-4a54-bcd2-162ed8bc69ab.png)
 -->
@@ -16,7 +15,7 @@ If you have a question and are unsure about something 🤔, pop it in the [Q&A s
 Please refer to [Python SDK goals](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Python-SDK-Goals) page for what the Python SDK strives to be. 
 
 ## Note
-There has been a lot of resources and documentation for the repository already created by the CRIPT team. Feel free to update the documentation and make it easy for anyone joining our community!
+There has been a lot of resources and documentation for the repository already created by the CRIPT team. Feel free to update the user documentation or repository wiki and make it easy for anyone joining our community! There is also a ton of information in the [Discussions tab](https://github.com/C-Accel-CRIPT/Python-SDK/discussions).
 
 Good documentation rules! 👍 💯 🥇
 
