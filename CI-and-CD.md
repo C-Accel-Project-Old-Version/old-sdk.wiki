@@ -60,6 +60,8 @@ Using [mypy](https://mypy.readthedocs.io/en/stable/) to test on every push and P
 
 Any place that we were unsure of the correct typing or if type checking was not applicable we added `# type: ignore` for mypy to ignore that part of the code. However, it is always more ideal to be able to have typings for everything within our code and not use `# type: ignore` anywhere and we are striving for that!
 
+> For more, refer to [wiki on Python Type Hinting](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Python-Type-Hints)
+
 ## Doctests
 using [Pytest doctest module](https://docs.pytest.org/en/7.1.x/how-to/doctest.html) to check that all the documentation code tests are working correctly
 
