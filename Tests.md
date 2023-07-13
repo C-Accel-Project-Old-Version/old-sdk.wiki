@@ -9,6 +9,7 @@ Testing can be a big help to catch any bugs and for when we are updating code or
 * All test files begin with the word test because by default [Pytest](https://docs.pytest.org/en/7.2.x/) automatically discovers and runs any file with names that start with test and contain test functions or classes.
 * The CRIPT Python SDK uses [Pytest](https://docs.pytest.org/en/7.2.x/) for all of its testing needs.
 * Tests also use [fixtures](https://docs.pytest.org/en/6.2.x/fixture.html) to keep the code clean, not repeat code, and make it easy to update and maintain.
+* Fixtures can be found within `conftest.py` file
 * Each function should be [self-documenting](https://en.wikipedia.org/wiki/Self-documenting_code), have an easy to understand name, minimal docstrings telling the programmers what is the aim of this test, and comments if needed to make the test/code clearer
     * Programmers are also encouraged to use [type hinting](https://docs.python.org/3/library/typing.html), but it is not required
 
