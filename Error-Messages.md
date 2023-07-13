@@ -1,3 +1,11 @@
+# Python SDK Errors
+
+## exception.py organization
+For the Python SDK, we have organized our files within `src/` such that each part is a directory, so it is clean and intuitive, then we create custom errors when needed
+
+## When to Create Custom Exceptions
+
+
 # Error Message Best Practices
 
 Error messages play a critical role in providing feedback to users when something goes wrong in a software application. Well-crafted error messages can greatly enhance the user experience by effectively communicating the issue and guiding users towards a resolution. This wiki page outlines some best practices for creating clear, concise, and user-friendly error messages.
@@ -27,3 +35,7 @@ Consider using visual cues, such as icons or color codes, to help differentiate 
 Always test your error messages with real users to ensure they are effective and understandable. Collect feedback and iterate on your error messages based on user input. Continuously improving your error messages will enhance the overall user experience and reduce user frustration.
 
 Remember, error messages should be treated as an opportunity to communicate with users and guide them through any problems they encounter. By following these best practices, you can create error messages that improve the user experience and promote user satisfaction.
+
+# Resources
+* [Standard Python Exceptions](https://docs.python.org/3/tutorial/errors.html)
+* [How to create Custom Python Exceptions](https://docs.python.org/3/tutorial/errors.html)
