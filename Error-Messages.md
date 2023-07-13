@@ -1,4 +1,4 @@
-# Python SDK Errors
+# CRIPT Python SDK Errors
 
 ## `exception.py` organization
 For the Python SDK, we have organized our files within `src/` such that each part is a directory, so it is clean and intuitive, then we create custom errors when needed. For example, all the custom errors that have to do with the API client object, is located within `src/cript/api/exception.py` and all exceptions for nodes are located within `src/cript/nodes/exceptions.py`. If we needed exceptions particular to only primary_nodes then we'd put them in `src/cript/nodes/primary_nodes/exceptions.py`
