@@ -18,6 +18,8 @@ It is often difficult to get 100s of files of code with many directories and be 
 
 ## Nodes
 
+## Node Attributes
+
 ### Primary Nodes
 
 ### Subobjects
