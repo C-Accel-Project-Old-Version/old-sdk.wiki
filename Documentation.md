@@ -84,3 +84,6 @@ To run mkdocs locally follow these steps:
 within `.github/workflows/docs.yaml` is the workflow to build the documentation from docstrings within src/cript/ and MD files 
 then push to the built html and css to [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch.
 The repository is configured to listen to the [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch for any pushes. Once there has been a push to gh-pages GitHub pages deploys deploys the new changes to the repositories GitHub pages URL
+
+## Help
+If you bump into any issues while working with [Material MkDocs](https://squidfunk.github.io/mkdocs-material/) documentation software, you have a few resources you can use. Firstly, can ask questions on [this repository's discussion](https://github.com/C-Accel-CRIPT/Python-SDK/discussions) and someone from the CRIPT Python SDK team will try to help. You can also refer to [Material MkDocs repository](https://github.com/squidfunk/mkdocs-material) for expert help in Material MkDocs. They also have a [discussions](https://github.com/squidfunk/mkdocs-material/discussions), [Material MkDocs support methods](https://squidfunk.github.io/mkdocs-material/faq/sponsoring/#support), and [gitter chat for live support](https://app.gitter.im/#/room/#squidfunk_mkdocs-material:gitter.im).
