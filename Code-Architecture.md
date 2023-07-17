@@ -6,6 +6,9 @@ It is often difficult to get 100s of files of code with many directories and be 
 
 ## Data Integrity and Giant JSON
 
+In the [previous SDK](https://github.com/C-Accel-CRIPT/cript), nodes had to be saved one at a time, this created issues because if half way through the script the user got an error, then within the database half of the project would have been uploaded and half would not have been. This becomes a bigger issue for update when if the script has a bug half way through upload, then half of the nodes are updated and half are outdated creating bad data in total. 
+
+
 ---
 
 ## API
@@ -63,33 +66,13 @@ all node attributes for the class are manipulated with getters and setters
 There are some places that the node attribute is named `property` and python has a reserved keyword called [property](https://docs.python.org/3/library/functions.html?highlight=property#property), for those scenarios we have put the property of the node at the bottom of the file, so that it doesn't create and issues with name clashes
 > Upgrade: in the future we are planning to use [Pydantic](https://docs.pydantic.dev/dev-v2/) and maybe we can use the python convention of calling it `property_` to not clash with the name. That way when we turn the node to JSON we call it `property` but when we are using it within Python we call it `property_`
 
-### Primary Nodes
-
-### Subobjects
-
-### Supporting Nodes
-
-### Exceptions
-
----
-
 ## Exceptions
-
----
+Please refer to [Exceptions wiki](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Exceptions)
 
 ## Documentation
-
-### MKDocs.yaml
-
-### docs/
-
-
----
+Please refer to [documentation wiki](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Documentation)
 
 ## Tests
-
-### Conftest.py
-
-
+please refer to [Tests Wiki](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Tests)
 
 
