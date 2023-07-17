@@ -160,50 +160,6 @@ and has software_config with software
         ```
 
         1. then remove that node from the JSON and save it separately 
-    4.  
-    
-    ## Code Thoughts
-    
-    ```python
-    def _prep_for_update():
-    	# orchestrates the prep
-    	# isolates the node to upload to API
-    		# saves UUID because it will be needed later
-    	# calls method to remove banned attributes from outermost layer of JSON
-    	# send PATCH request to get feedback from API
-    	# response = _send_patch_request(JSON, node_type, node_uuid)
-    	# if error_message comes back
-    		# check if the error message is `Additional properties are not allowed ...`
-    		# turn the node that it has a problem with into a UUID and try again
-    			# unallowed_node_uuid = _get_uuid_from_error_message(api_error_message)
-    			# new_json = _convert_node_to_uuid(JSON, unallowed_node_uuid)
-    	# if it has a problem again
-    		# then remove that node altogether and try again
-    
-    	# alternatively, just isolate the node from top and bottom 
-    	# and just send that to not bump into any issues with other nodes
-    
-    def _removed_banned_attributes(JSON: Dict) -> Dict:
-    		banned_attributes = ["created_at", "created_by", "uid", "uuid"]
-    		# remove banned attributes from the outermost layer of the JSON
-    
-    def _get_uuid_from_error_message(api_error_message) -> str:
-    	# takes an API error message
-    	# strips the UUID and returns that
-    
-    def _send_patch_request(JSON, node_type, node_uuid) -> Union[None, error_str]:
-    	# creates an API endpoint
-    		# host url/node_type/node_uuid
-    	# make PATCH request
-    		# if 200 return None and move on
-    		# else get the error message from API and return it
-    
-    def _convert_node_to_uuid(JSON: Dict, unallowed_node_uuid: str) -> Dict:
-    	# find the unallowed node within the JSON
-    	# strip all field from the unallowed node except for UUID
-    	# return the JSON
-    ```
-
 ---
 
 ## Recommendation
