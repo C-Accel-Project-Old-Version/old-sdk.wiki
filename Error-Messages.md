@@ -3,10 +3,6 @@
 ## `exception.py` organization
 For the Python SDK, we have organized our files within `src/` such that each part is a directory, so it is clean and intuitive, then we create custom errors when needed. For example, all the custom errors that have to do with the API client object, is located within `src/cript/api/exception.py` and all exceptions for nodes are located within `src/cript/nodes/exceptions.py`. If we needed exceptions particular to only primary_nodes then we'd put them in `src/cript/nodes/primary_nodes/exceptions.py`
 
-## Document Custom Exceptions
-
-It is also very important for the custom exception to have a detailed documentation on it. When the user gets confused from the exception, they should be able to bring up the documentation, read all about it, and then know exactly what happened, why it happened, and what steps they should take to debug it. Having a `Troubleshoot` section within each custom exception documentation can be very helpful as well.
-
 <br />
 
 # Error Message General Best Practices
@@ -20,6 +16,10 @@ Some errors either common sense and are easy to fix, however, custom exceptions 
 Ideally the exception should be raised in the right place within the code so that when the user is reading through the stack trace to figure out how and where the error occurred it makes it easy to understand. It would be hard to understand how to debug a program if an error occurred on line 5 of the code, but the error is pointing to line 20.
 
 Error messages play a critical role in providing feedback to users when something goes wrong in a software application. Well-crafted error messages can greatly enhance the user experience by effectively communicating the issue and guiding users towards a resolution. This wiki page outlines some best practices for creating clear, concise, and user-friendly error messages.
+
+## Document Custom Exceptions
+
+It is also very important for the custom exception to have a detailed documentation on it. When the user gets confused from the exception, they should be able to bring up the documentation, read all about it, and then know exactly what happened, why it happened, and what steps they should take to debug it. Having a `Troubleshoot` section within each custom exception documentation can be very helpful as well.
 
 ## Be Clear and Specific
 
