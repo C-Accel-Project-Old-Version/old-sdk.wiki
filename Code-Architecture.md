@@ -23,6 +23,45 @@ It is often difficult to get 100s of files of code with many directories and be 
 ## Nodes
 
 ### Node Attributes
+All node attributes are encapsulated in [Python dataclass](https://docs.python.org/3/library/dataclasses.html) to easily serialize and deserialize
+
+```python
+    @dataclass(frozen=True)
+    class JsonAttributes(PrimaryBaseNode.JsonAttributes):
+        """
+        all Material attributes
+        """
+        # identifier sub-object for the material
+        identifiers: List[Dict[str, str]] = field(default_factory=dict)  # type: ignore
+        component: List["Material"] = field(default_factory=list)
+        process: Optional[Process] = None
+        property: List[Any] = field(default_factory=list)
+        parent_material: Optional["Material"] = None
+        computational_forcefield: Optional[Any] = None
+        keyword: List[str] = field(default_factory=list)
+
+    _json_attrs: JsonAttributes = JsonAttributes()
+```
+
+all node attributes for the class are manipulated with getters and setters
+
+```python
+    @property
+    @beartype
+    def keyword(self) -> List[str]:
+        return self._json_attrs.keyword
+
+    @keyword.setter
+    @beartype
+    def keyword(self, new_keyword_list: List[str]) -> None:
+        new_attrs = replace(self._json_attrs, keyword=new_keyword_list)
+        self._update_json_attrs_if_valid(new_attrs)
+
+```
+
+#### `Property` special case
+There are some places that the node attribute is named `property` and python has a reserved keyword called [property](https://docs.python.org/3/library/functions.html?highlight=property#property), for those scenarios we have put the property of the node at the bottom of the file, so that it doesn't create and issues with name clashes
+> Upgrade: in the future we are planning to use [Pydantic](https://docs.pydantic.dev/dev-v2/) and maybe we can use the python convention of calling it `property_` to not clash with the name. That way when we turn the node to JSON we call it `property` but when we are using it within Python we call it `property_`
 
 ### Primary Nodes
 
