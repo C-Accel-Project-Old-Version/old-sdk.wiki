@@ -13,14 +13,6 @@ In the [previous SDK](https://github.com/C-Accel-CRIPT/cript), nodes had to be s
 
 ## API
 
-### API Class
-
-### Search Modes
-
-### Paginator
-
-### Exceptions
-
 ---
 
 ## Nodes
