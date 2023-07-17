@@ -210,4 +210,3 @@ and has software_config with software
 * When working on integration write out the HTTP request payload by hand
 * use [Postman software](https://www.postman.com/) to send HTTP response to the API and get the response
 * design the step by step logic on paper, then attempt to code it
-* 
