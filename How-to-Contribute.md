@@ -45,3 +45,4 @@ Your contributions are also recognized within GitHub as well.
 ## Resources
 * [Open Source tutorial video by freecodecamp](https://youtu.be/yzeVMecydCE)
 * [Open Source tutorial video by WebDev Simplified](https://youtu.be/GbqSvJs-6W4)
+* [freecodecamp blog article on contributing to open-source ](https://www.freecodecamp.org/news/how-to-make-your-first-open-source-contribution/)
