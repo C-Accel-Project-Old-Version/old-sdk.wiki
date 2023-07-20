@@ -5,3 +5,4 @@
 ## Resources
 * [What is DB Schema?](https://www.ibm.com/topics/database-schema)
 * [JSON Schema Documentation](https://json-schema.org/)
+* [DB Schema Script in Discussion Section](https://github.com/C-Accel-CRIPT/Python-SDK/discussions/214)
