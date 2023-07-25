@@ -2,7 +2,7 @@
 
 [Python.SDK.Clean.Code.pptx](https://github.com/C-Accel-CRIPT/Python-SDK/files/11241460/Python.SDK.Clean.Code.pptx)
 
-## Named Arguments Over Positional Arguments
+## Use Named Arguments
 When calling functions, methods, or classes, named arguments are preferred over positional arguments, as they are more explicit, easier to read, and easier to maintain.
 
 ## Resources
