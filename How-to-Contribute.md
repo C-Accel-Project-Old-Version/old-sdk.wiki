@@ -1,5 +1,7 @@
 # How to Contribute
 
+Please be sure to read through CONTRIBUTING.md file that gives a quick summary on how to contribute to the CRIPT Python SDK project.
+
 ## The Data Model
 In order to contribute or work with CRIPT, it is essential that the [CRIPT data model](https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_si_001.pdf) is understood. 
 
