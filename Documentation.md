@@ -96,9 +96,9 @@ The tools that I have used in the past that were really helpful include:
     * Older tool that can check the website quickly and report broken links
     * [YouTube Video Tutorial](https://www.youtube.com/watch?v=5GqHIjBJdm0)
 
-> Before running the crawlers locally on the documentation website, I'd recommend building the site and then serving it locally not bump into any issues regarding the documentation website breaking or being slow
+> Before running the crawlers locally on the documentation website, I'd recommend building the site and then serving it locally not bump into any issues regarding the documentation website breaking or being slow. `mkdocs build`
 
-> Ideally, we'd want to check all broken links in CI and get a notification as soon as something breaks for us to fix, so there will never be a broken link in the documentation pages
+> Ideally, we'd want to check all broken links in [CI](https://github.com/C-Accel-CRIPT/Python-SDK/blob/develop/.github/workflows/docs_check.yaml) and get a notification as soon as something breaks for us to fix, so there will never be a broken link in the documentation pages
 
 
 
