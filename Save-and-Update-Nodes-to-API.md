@@ -160,6 +160,26 @@ and has software_config with software
         ```
 
         1. then remove that node from the JSON and save it separately 
+
+## Quick Notes
+```
+see if node exists
+if yes
+	send patch
+		if error
+			find the node within the graph and send that to the API
+				try to post again
+					if error repeat the process
+if not found
+	post project
+		if bad uuid
+			find the uuid that is bad from the graph
+				post that
+					get a 200 response
+						post the project again
+							if error, then repeat the process
+```
+
 ---
 
 ## Recommendation
