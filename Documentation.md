@@ -85,5 +85,22 @@ within `.github/workflows/docs.yaml` is the workflow to build the documentation 
 then push to the built html and css to [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch.
 The repository is configured to listen to the [gh-pages](https://github.com/C-Accel-CRIPT/Python-SDK/tree/gh-pages) branch for any pushes. Once there has been a push to gh-pages GitHub pages deploys deploys the new changes to the repositories GitHub pages URL
 
+## Fixing Broken Links
+From past experience I've noticed that MkDocs is able to notify developers of some of the broken links, however, it is not able to find all the borken links especially if there are links within docstrings. 
+
+### Link Tools
+The tools that I have used in the past that were really helpful include:
+* [screaming frog](https://www.screamingfrog.co.uk/seo-spider/)
+    * Web crawler mainly used for [SEO](https://developer.mozilla.org/en-US/docs/Glossary/SEO) and will also report broken links for us to fix
+* [Xenu's Link Checker](https://home.snafu.de/tilman/xenulink.html#Download)
+    * Older tool that can check the website quickly and report broken links
+    * [YouTube Video Tutorial](https://www.youtube.com/watch?v=5GqHIjBJdm0)
+
+> Before running the crawlers locally on the documentation website, I'd recommend building the site and then serving it locally not bump into any issues regarding the documentation website breaking or being slow
+
+> Ideally, we'd want to check all broken links in CI and get a notification as soon as something breaks for us to fix, so there will never be a broken link in the documentation pages
+
+
+
 ## Help
 If you bump into any issues while working with [Material MkDocs](https://squidfunk.github.io/mkdocs-material/) documentation software, you have a few resources you can use. Firstly, can ask questions on [this repository's discussion](https://github.com/C-Accel-CRIPT/Python-SDK/discussions) and someone from the CRIPT Python SDK team will try to help. You can also refer to [Material MkDocs repository](https://github.com/squidfunk/mkdocs-material) for expert help in Material MkDocs. They also have a [discussions](https://github.com/squidfunk/mkdocs-material/discussions), [Material MkDocs support methods](https://squidfunk.github.io/mkdocs-material/faq/sponsoring/#support), and [gitter chat for live support](https://app.gitter.im/#/room/#squidfunk_mkdocs-material:gitter.im).
