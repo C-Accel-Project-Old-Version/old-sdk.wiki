@@ -13,6 +13,13 @@ In the [previous SDK](https://github.com/C-Accel-CRIPT/cript), nodes had to be s
 
 ## API
 
+The API client class is meant to be used to interact with the API. An instance of the object is available globally for the whole SDK to use when needing to interact with the `db schema`, know the `host` the user defined, `upload files`, or more.
+
+### HTTP Headers
+
+### AWS S3
+
+
 ---
 
 ## Nodes
