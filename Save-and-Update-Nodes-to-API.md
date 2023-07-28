@@ -29,6 +29,30 @@ The way the SDK handles this is by getting feedback from the API, learning from 
      1. if the API responds with [HTTP 400](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400) `{Bad UUID Error}` then that means a node has been condensed a node to UUID that does not yet exist on the API
           > save the condensed UUID node to the API, then try sending the giant JSON again
 
+### Code for Condensing node to UUID
+```python
+    # core.py
+    def get_json(
+        self,
+        handled_ids: Optional[Set[str]] = None,
+        known_uuid: Optional[Set[str]] = None,
+        suppress_attributes: Optional[Dict[str, Set[str]]] = None,
+        is_patch=False,
+        condense_to_uuid={
+            "Material": ["parent_material", "component"],
+            "Inventory": ["material"],
+            "Ingredient": ["material"],
+            "Property": ["component"],
+            "ComputationProcess": ["material"],
+            "Data": ["material"],
+            "Process": ["product", "waste"],
+            "Project": ["member", "admin"],
+            "Collection": ["member", "admin"],
+        },
+        **kwargs
+    ):
+```
+
 ### `Bad UUID` API Error Solution Steps
 1. Find the `Bad UUID` node by its UUID from the Project tree
 1. Save the full node to the API
