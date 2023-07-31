@@ -10,7 +10,7 @@ We will run the same test automatically before we are able to merge the code.
 
 If you are using Windows, be sure to run `trunk fmt` through WSL terminal.
 
-### Yamllint
+### [Yamllint](https://yamllint.readthedocs.io/en/stable/)
 > documentation coming soon...
 
 ### Markdown lint
@@ -25,6 +25,8 @@ Our Trunk CI includes [isort](https://pycqa.github.io/isort/) to catch any impor
 
 ### cspell
 As part of the CI checks in the trunk CI, we utilize [cspell](https://cspell.org/) to perform spell checking. It scans our code, comments, and docstrings for spelling errors. This feature is highly valuable as it helps us catch any spelling mistakes and ensures that our documentation remains free from spelling errors (including docstrings that are converted into documentation).
+
+### [prettier](https://www.npmjs.com/package/prettier)
 
 #### Configuration
 within `.trunk/configs/.cspell.json` is a JSON file with a list of all words we added to its dictionary and therefor ignores.
