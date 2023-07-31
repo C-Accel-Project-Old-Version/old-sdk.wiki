@@ -68,6 +68,8 @@ all node attributes for the class are manipulated with getters and setters
 There are some places that the node attribute is named `property` and python has a reserved keyword called [property](https://docs.python.org/3/library/functions.html?highlight=property#property), for those scenarios we have put the property of the node at the bottom of the file, so that it doesn't create and issues with name clashes
 > Upgrade: in the future we are planning to use [Pydantic](https://docs.pydantic.dev/dev-v2/) and maybe we can use the python convention of calling it `property_` to not clash with the name. That way when we turn the node to JSON we call it `property` but when we are using it within Python we call it `property_`
 
+## Serialization and Deserialization
+
 ## Exceptions
 Please refer to [Exceptions wiki](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Exceptions)
 
