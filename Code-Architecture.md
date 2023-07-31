@@ -16,8 +16,10 @@ In the [previous SDK](https://github.com/C-Accel-CRIPT/cript), nodes had to be s
 The API client class is meant to be used to interact with the API. An instance of the object is available globally for the whole SDK to use when needing to interact with the `db schema`, know the `host` the user defined, `upload files`, or more.
 
 ### HTTP Headers
+`_http_headers` variable is created in the `cript.API()` object to be able to interact with the API through [http requests](https://developer.mozilla.org/en-US/docs/Web/HTTP)
 
 ### AWS S3
+S3 variable/property is created from the api `storage_token` and this object is only initialized and cached if the user needs to start upload files to cloud storage, otherwise, it is never initialized as it is not needed.
 
 ### `cript.API.save()`
 Please refer to [save & update wiki documentation](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Save-and-Update-Nodes-to-API)
