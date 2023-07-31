@@ -69,6 +69,7 @@ There are some places that the node attribute is named `property` and python has
 > Upgrade: in the future we are planning to use [Pydantic](https://docs.pydantic.dev/dev-v2/) and maybe we can use the python convention of calling it `property_` to not clash with the name. That way when we turn the node to JSON we call it `property` but when we are using it within Python we call it `property_`
 
 ## Serialization and Deserialization
+Please refer to [serialization & deserialization wiki](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Serialization-and-Deserialization)
 
 ## Exceptions
 Please refer to [Exceptions wiki](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Exceptions)
