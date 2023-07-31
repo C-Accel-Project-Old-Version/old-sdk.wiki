@@ -19,6 +19,9 @@ The API client class is meant to be used to interact with the API. An instance o
 
 ### AWS S3
 
+### `cript.API.save()`
+Please refer to [save & update wiki documentation](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Save-and-Update-Nodes-to-API)
+
 
 ---
 
