@@ -204,6 +204,22 @@ if not found
 							if error, then repeat the process
 ```
 
+
+## Fields that must be removed for `PATCH`
+```python
+REMOVE_ATTRIBUTES = [
+    "uid",
+    "uuid",
+    "public",
+    "locked",
+    "model_version",
+    "created_at",
+    "updated_at",
+    "created_by",
+    "updated_by",
+]
+```
+
 ---
 
 ## Recommendation
