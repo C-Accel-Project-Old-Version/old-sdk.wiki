@@ -1,3 +1,4 @@
+# Manually Deploy to [Pypi](https://pypi.org/)
 ## Create GitHub Release
 > Merging [develop](https://github.com/C-Accel-CRIPT/Python-SDK/tree/develop) branch to [main](https://github.com/C-Accel-CRIPT/Python-SDK) branch is considered a release
 1. Clone repo
