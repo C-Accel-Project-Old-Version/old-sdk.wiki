@@ -31,6 +31,7 @@ https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_s
 * Try to always use named arguments in your code examples, so the user is able to clearly understand the code and what each value is for
 * Have comments in code examples where applicable, to better explain the code and what could be confusing
 * choose good clear self-documenting names for the code examples for the user to easily understand the code
+* For documenting exceptions and errors please visit [CRIPT Python SDK Exceptions wiki article](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Exceptions#exception-documentation)
 
 
 ### Good Examples
