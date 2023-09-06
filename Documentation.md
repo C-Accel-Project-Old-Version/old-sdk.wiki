@@ -53,6 +53,60 @@ This is generally the ideal order to put things for [Numpy style docstrings](htt
 1. Warns
 1. Raises
 
+### Example
+```python
+def add_numbers(a, b):
+    """
+    Add two numbers together.
+
+    This is the extended summary section. 
+    This function is a basic example to demonstrate the proper order
+    of NumPy-style docstrings. It takes two numbers, adds them, and returns the result.
+
+    Parameters
+    ----------
+    a : float
+        The first number to add.
+    b : float
+        The second number to add.
+
+    Returns
+    -------
+    float
+        The sum of `a` and `b`.
+
+    Notes
+    -----
+    This is a simple addition function and may not handle edge cases.
+
+    Examples
+    --------
+    >>> add_numbers(1, 2)
+    3
+    >>> add_numbers(0.5, 0.5)
+    1.0
+
+    Warns
+    -----
+    UserWarning
+        If either of the numbers is very large, the result might not be accurate.
+
+    Raises
+    ------
+    TypeError
+        If input arguments are not numbers.
+
+    """
+    if not (isinstance(a, (int, float)) and isinstance(b, (int, float))):
+        raise TypeError("Both arguments should be numbers")
+
+    if abs(a) > 1e7 or abs(b) > 1e7:
+        import warnings
+        warnings.warn("Very large numbers detected. Result might not be accurate.", UserWarning)
+
+    return a + b
+```
+
 
 <br />
 <br />
