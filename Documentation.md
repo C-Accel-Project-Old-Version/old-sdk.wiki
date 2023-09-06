@@ -33,7 +33,6 @@ https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_s
 * choose good clear self-documenting names for the code examples for the user to easily understand the code
 * For documenting exceptions and errors please visit [CRIPT Python SDK Exceptions wiki article](https://github.com/C-Accel-CRIPT/Python-SDK/wiki/Exceptions#exception-documentation)
 
-
 ### Good Examples
 * Google has some of the best documentation.
     * [Google Maps API documentation](https://developers.google.com/maps/documentation/javascript/adding-a-google-map)
@@ -42,6 +41,17 @@ https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_s
 * [React Native Documentation](https://reactnative.dev/docs/button)
 * [Digital Ocean Django deployment documentation](https://docs.digitalocean.com/tutorials/app-deploy-django-app/)
 * [Java Docs](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html) can be good too.
+
+## [numpy style docstring](https://numpydoc.readthedocs.io/en/latest/format.html) ideal order
+This is generally the ideal order to put things for [Numpy style docstrings](https://numpydoc.readthedocs.io/en/latest/format.html).
+
+1. Short Summary
+1. Extended Summary
+1. Parameters
+1. Returns or Yields
+1. Other sections (Examples, Notes, References, etc.)
+1. Warns
+1. Raises
 
 
 <br />
