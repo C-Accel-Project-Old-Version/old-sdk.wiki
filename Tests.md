@@ -160,6 +160,10 @@ The strategy for integration tests are basically to do CRUD operation for every 
 
 > Note: This indirectly tests the `cript.API.search(...)` method as well when we are searching by `EXACT_NAME` within the API
 
+For integration tests to run, the user must specify `HAS_INTEGRATION_TESTS_ENABLED` in `conftest.py` to be `True` by either hardcoding it to True, *not recommended, but will do in a quick pinch* or by specifying the environment variable `CRIPT_TESTS` to be `True` within your environment.
+
+> This variable was needed to quickly turn `ON` or `OFF` integration tests when testing on GitHub workflow CI because it did not have a connection to the API and those tests would always fail, and this variable was much better than remembering to comment and uncomment blocks of tests across multiple files and functions.
+
 
 > more coming soon...
 
