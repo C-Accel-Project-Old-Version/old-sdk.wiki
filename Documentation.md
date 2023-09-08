@@ -37,6 +37,7 @@ https://pubs.acs.org/doi/suppl/10.1021/acscentsci.3c00011/suppl_file/oc3c00011_s
 * Google has some of the best documentation.
     * [Google Maps API documentation](https://developers.google.com/maps/documentation/javascript/adding-a-google-map)
     * [Gmail Documentation](https://support.google.com/mail/answer/2819488?hl=en&co=GENIE.Platform%3DDesktop)
+* [Atlassian BitBucket](https://www.atlassian.com/git/tutorials/using-branches/merge-conflicts)
 * [Django Documentation](https://docs.djangoproject.com/en/4.1/intro/tutorial01/)
 * [React Native Documentation](https://reactnative.dev/docs/button)
 * [Digital Ocean Django deployment documentation](https://docs.digitalocean.com/tutorials/app-deploy-django-app/)
