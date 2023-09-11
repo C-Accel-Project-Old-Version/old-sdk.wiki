@@ -6,6 +6,7 @@
 1. Bump the ‘version’ of the SDK within setup.cfg appropriately and in compliance to [Semantic Versioning](https://semver.org/) 
 1. Merge `develop` branch into `main` branch on GitHub
     * The `main` branch should always reflect what is deployed to [CRIPT Pypi](https://pypi.org/project/cript/)
+    * > NOTE: Be sure to always do a regular `merge` on GitHub instead of a `Squash & Merge` because `Squash & Merge` will create merge conflicts the next time we need to merge `develop` into `main`
 1. Create a new release with a new tag on and deploy it to [GitHub releases](https://github.com/C-Accel-CRIPT/cript/releases)
 1. All releases should have clear release notes written and for the user and what concerns them
     * Any breaking changes should be clearly written and a step by step guide to migrating should be provided
