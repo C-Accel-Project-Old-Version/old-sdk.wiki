@@ -47,9 +47,7 @@ git fetch origin     # fetch the latest branches from remote
 git checkout main    # checkout the new main which is now the same as develop
 ```
 
-
 ---
-
 
 ## Create a Pypi Release
 1. Checkout to main branch
@@ -61,6 +59,12 @@ git checkout main    # checkout the new main which is now the same as develop
     1. `Python -m build`
 1. Deploy with twine
     1. `twine upload dist/*`
+
+---
+
+## Writing Release Notes
+> documentation/tutorial coming soon...
+
 
 ---
 
