@@ -29,8 +29,24 @@ This is the most recommended way or fixing the merge conflicts. Fix merge confli
 Previously in release of v2.0.0 we merged `develop` into `main` via `squash & merge`, which later created a ton of merge conflicts.
 The way we fixed these merge conflicts was via force pushing `develop` into `main` and completely overwriting `main` branches history with `develop`. 
 Then deleting our local `main` branch and fetching it again from the repository.
-I think it is recommended to make an [announcement on the discussions page](https://github.com/C-Accel-CRIPT/Python-SDK/discussions)
+It is recommended to make an [announcement on the discussions page](https://github.com/C-Accel-CRIPT/Python-SDK/discussions)
 so that everyone using the SDK `main` branch, can delete their local copy and pull down the new one.
+
+#### Terminal Commands to Force Push `Develop` Onto `Main`
+
+**Force Push Develop Onto Main**
+```bash
+git checkout develop
+git push origin develop:main --force     # force push develop onto main
+```
+
+**Refresh Main From Repo**
+```bash
+git branch -d main   # delete the local main branch
+git fetch origin     # fetch the latest branches from remote
+git checkout main    # checkout the new main which is now the same as develop
+```
+
 
 ---
 
