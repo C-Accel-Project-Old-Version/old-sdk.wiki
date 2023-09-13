@@ -31,3 +31,4 @@ and in the [releases section](https://github.com/C-Accel-CRIPT/Python-SDK/releas
 
 ## Resources
 * [Repository best practices](https://docs.github.com/en/repositories/creating-and-managing-repositories/best-practices-for-repositories)
+* [Merge Queue Explanation](https://youtu.be/8aIK49l2abk?si=3FqUvo4ipzVTXh1_)
