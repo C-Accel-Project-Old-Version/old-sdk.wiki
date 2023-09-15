@@ -1,5 +1,29 @@
 # Current GitHub Workflow CI/CD 
 
+## Configuration
+
+### Required Checks
+<details>
+
+<summary> click to see screenshots of configuration </summary>
+
+#### Main Branch
+![image](https://github.com/C-Accel-CRIPT/Python-SDK/assets/26590757/ba40627b-5b46-44f8-ba2f-3effe7884470)
+
+#### Develop Branch
+![image](https://github.com/C-Accel-CRIPT/Python-SDK/assets/26590757/b6eb1c89-26b6-42c6-bae9-30427c0f1dee)
+
+</details>
+
+### Merge Queue
+<details>
+
+<summary> click to see screenshots of configuration </summary>
+
+![image](https://github.com/C-Accel-CRIPT/Python-SDK/assets/26590757/c868dae8-a71c-47e0-a6bb-c65300a88d35)
+
+</details>
+
 ## Trunk
 Keeps our code clean, formatted correctly, finds any unused variables, etc.
 
