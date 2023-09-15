@@ -34,6 +34,25 @@ We will run the same test automatically before we are able to merge the code.
 
 If you are using Windows, be sure to run `trunk fmt` through WSL terminal.
 
+### How to Upgrade
+To upgrade trunk run
+
+```bash
+trunk upgrade
+```
+
+### All Trunk Linters
+* black 
+* cspell
+* markdownlint 
+* osv-scanner
+* prettier
+* ruff
+* trivy
+* trufflehog
+
+---
+
 ### [Yamllint](https://yamllint.readthedocs.io/en/stable/)
 > documentation coming soon...
 
