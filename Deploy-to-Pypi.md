@@ -5,7 +5,7 @@
 > Merging [develop](https://github.com/C-Accel-CRIPT/Python-SDK/tree/develop) branch to [main](https://github.com/C-Accel-CRIPT/Python-SDK) branch is considered a release
 1. Clone repo
     1. git clone` CRIPT SDK Repository
-1. Bump the ‘version’ of the SDK within setup.cfg appropriately and in compliance to [Semantic Versioning](https://semver.org/) 
+1. **Bump the ‘version’ of the SDK within setup.cfg appropriately and in compliance to [Semantic Versioning](https://semver.org/)** 
 1. Merge `develop` branch into `main` branch on GitHub
     * The `main` branch should always reflect what is deployed to [CRIPT Pypi](https://pypi.org/project/cript/)
     * > Warning: Be sure to always do a regular `merge` on GitHub instead of a `Squash & Merge` because `Squash & Merge` will create merge conflicts the next time we need to merge `develop` into `main`
